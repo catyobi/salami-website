@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "briq-parrilla",
+      "name_es": "Briquetas de carbón para parrilla",
+      "name_en": "Charcoal briquettes for grilling",
+      "price": "",
+      "specs_es": "",
+      "specs_en": "",
+      "image": ""
+    },
+    {
+      "id": "briq-barril",
+      "name_es": "Briquetas de carbón para barril",
+      "name_en": "Charcoal briquettes for barrel smokers",
+      "price": "",
+      "specs_es": "",
+      "specs_en": "",
+      "image": ""
+    },
+    {
+      "id": "pellets",
+      "name_es": "Pellets de madera para ahumado",
+      "name_en": "Wood pellets for smoking",
+      "price": "",
+      "specs_es": "",
+      "specs_en": "",
+      "image": ""
+    },
+    {
+      "id": "equipos-bbq",
+      "name_es": "Equipos BBQ en aluminio",
+      "name_en": "Aluminum BBQ equipment",
+      "price": "",
+      "specs_es": "",
+      "specs_en": "",
+      "image": ""
+    },
+    {
+      "id": "resistencias",
+      "name_es": "Resistencias para equipos de pellet",
+      "name_en": "Heating elements for pellet equipment",
+      "price": "",
+      "specs_es": "",
+      "specs_en": "",
+      "image": ""
+    },
+    {
+      "id": "chimeneas",
+      "name_es": "Chimeneas de pellet",
+      "name_en": "Pellet chimneys",
+      "price": "",
+      "specs_es": "",
+      "specs_en": "",
+      "image": ""
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "res",
+      "image": "/images/photo-sizzling-coals.jpg",
+      "name_es": "Experiencia de la res",
+      "name_en": "The Beef Experience",
+      "desc_es": "",
+      "desc_en": ""
+    },
+    {
+      "id": "cerdo",
+      "image": "",
+      "name_es": "Experiencia del cerdo",
+      "name_en": "The Pork Experience",
+      "desc_es": "",
+      "desc_en": ""
+    },
+    {
+      "id": "mariscos",
+      "image": "",
+      "name_es": "Experiencia de pescados y mariscos",
+      "name_en": "The Seafood Experience",
+      "desc_es": "",
+      "desc_en": ""
+    },
+    {
+      "id": "paella",
+      "image": "",
+      "name_es": "Experiencia de paella",
+      "name_en": "The Paella Experience",
+      "desc_es": "",
+      "desc_en": ""
+    },
+    {
+      "id": "cordero",
+      "image": "",
+      "name_es": "Experiencia de cordero",
+      "name_en": "The Lamb Experience",
+      "desc_es": "",
+      "desc_en": ""
+    },
+    {
+      "id": "res2",
+      "image": "",
+      "name_es": "Experiencia de la res II",
+      "name_en": "The Beef Experience II",
+      "desc_es": "",
+      "desc_en": ""
+    },
+    {
+      "id": "norteamericanos",
+      "image": "",
+      "name_es": "Experiencia de cortes norteamericanos",
+      "name_en": "The North American Cuts Experience",
+      "desc_es": "",
+      "desc_en": ""
+    },
+    {
+      "id": "pizza",
+      "image": "",
+      "name_es": "Experiencia de pizza",
+      "name_en": "The Pizza Experience",
+      "desc_es": "",
+      "desc_en": ""
+    },
+    {
+      "id": "mexicana",
+      "image": "",
+      "name_es": "Experiencia de cocina mexicana",
+      "name_en": "The Mexican Cuisine Experience",
+      "desc_es": "",
+      "desc_en": ""
+    }
+  ]
+}

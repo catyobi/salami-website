@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Administrador | SALAMI Pasión a la Parrilla</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="admin.css">
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body class="adm">
+
+<header class="adm-top">
+  <img class="adm-top__logo" src="../images/logo/wordmark-white.svg" alt="SALAMI" width="140" height="26">
+  <span class="adm-top__title">Administrador del sitio</span>
+  <div class="adm-top__right" id="adm-user" hidden>
+    <span id="adm-hello"></span>
+    <a class="adm-link" href="../" target="_blank" rel="noopener">Ver sitio ↗</a>
+    <button type="button" class="adm-link" id="adm-logout">Salir</button>
+  </div>
+</header>
+
+<!-- Login -->
+<main class="adm-login" id="adm-login" hidden>
+  <img src="../images/logo/badge-primary-red-charcoal.svg" alt="" width="96" height="96">
+  <h1>Bienvenido</h1>
+  <p>Aquí puede actualizar los cursos, productos, experiencias y fotos del sitio de SALAMI.</p>
+  <button type="button" class="btn btn--primary" id="adm-login-btn">Iniciar sesión</button>
+  <p class="adm-muted">El acceso es solo por invitación. Si olvidó su contraseña, use «¿Olvidó su contraseña?» en la ventana de inicio de sesión.</p>
+</main>
+
+<!-- Dashboard -->
+<main class="adm-main" id="adm-app" hidden>
+  <div class="adm-publish" id="adm-publish" aria-live="polite"></div>
+
+  <nav class="adm-tabs" role="tablist" aria-label="Secciones">
+    <button type="button" role="tab" data-tab="cursos" aria-selected="true">Cursos</button>
+    <button type="button" role="tab" data-tab="productos" aria-selected="false">Productos</button>
+    <button type="button" role="tab" data-tab="experiencias" aria-selected="false">Experiencias</button>
+    <button type="button" role="tab" data-tab="fotos" aria-selected="false">Fotos</button>
+  </nav>
+
+  <section class="adm-panel" id="adm-panel"></section>
+</main>
+
+<div class="adm-loading" id="adm-loading">Cargando…</div>
+<div class="adm-toast" id="adm-toast" role="status" aria-live="polite" hidden></div>
+
+<!-- Photo picker -->
+<div class="adm-modal" id="adm-picker" hidden>
+  <div class="adm-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="adm-picker-title">
+    <div class="adm-modal__head">
+      <h2 id="adm-picker-title">Elegir una foto</h2>
+      <button type="button" class="adm-link" data-close-picker>Cerrar ✕</button>
+    </div>
+    <div class="adm-gallery" id="adm-picker-grid"></div>
+  </div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
